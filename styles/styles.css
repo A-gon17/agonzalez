@@ -84,3 +84,17 @@ thead th {
 tbody tr:nth-child(even) {
   background-color: #fafafa;
 }
+
+#countdown {
+  background-color: #db8791;
+  color: #4f1227;
+  text-align: center;
+  padding: 30px;
+  margin: 20px auto; 
+  max-width: 600px;
+  border-radius: 10px;
+}
+
+#timer{
+  font-size: 28px;
+}

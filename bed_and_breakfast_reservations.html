@@ -1,29 +1,28 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-   <meta charset="utf-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <meta name="description" content="This page is the reservations page and includes a table of the prices.">
-   <title>Matcha Bed and Breakfast Hot Matcha Latte reservation</title>
-   <link href="styles/styles.css" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="This page is the reservations page and includes a table of the prices.">
+<title>Matcha Bed and Breakfast Hot Matcha Latte reservations</title>
+<link href="styles/styles.css" rel="stylesheet">
 </head>
 <body>
 <div id="wrapper">
-   <div id="wrapper">
-   <header>
+  <header>
       <h1>Matcha Bed and Breakfast</h1>
   </header>
   <nav>
    <ul> 
-      <li><a href="index.html">Home</a></li>
-	   <li><a href="rooms/hot_matcha_latte_room.html">Hot Matcha Latte Room</a></li>
-	   <li><a href="rooms/iced_matcha_latte_room.html">Iced Matcha Latte Room</a></li>
-      <li><a href="bed_and_breakfast_reservations.html">Reservations</a></li>
-	   <li><a href="events/special_events.html">Weekend Events</a></li>
-	   <li><a href="contact.html">Contact</a></li>
+    <li><a href="index.html">Home</a></li>
+	<li><a href="rooms/hot_matcha_latte_room.html">Hot Matcha Latte Room</a></li>
+	<li><a href="rooms/iced_matcha_latte_room.html">Iced Matcha Latte Room</a></li>
+   <li><a href="bed_and_breakfast_reservations.html">Reservations</a></li>
+	<li><a href="events/special_events.html">Weekend Events</a></li>
+	<li><a href="contact.html">Contact</a></li>
   </ul>
   </nav>
-  </div>
+
    <main>
    <section>
       <h2>Room Reservation</h2>
@@ -70,7 +69,7 @@
             
             <div class="formRow">
                <label for="sweetener">What's your favorite way to sweeten your matcha drink?</label>
-               <input name="favSweetener" id="sweetener" type="text" list="sweetnerType">
+               <input name="favSweetener" id="sweetener" type="text" list="sweetenerType">
                <datalist id="sweetnerType">
                   <option value="Simple Syrup">
                   <option value="Agave Nectar">
@@ -92,7 +91,7 @@
             <legend>Stay Dates &amp; Preferences</legend>
             
             <div class="formRow">
-               <label for="checkIn">Prefered check-in date*</label>
+               <label for="checkIn">Preferred check-in date*</label>
                <input name="checkInDate" id="checkIn" type="date" required>
                <label for="checkOut">Check-out date*</label>
                <input name="checkOutDate" id="checkOut" type="date" required>
@@ -109,8 +108,8 @@
             </div> 
             
             <div class="formRow">
-               <label>Would you like us to provide customized cups/mugs for your matcha drinks? ($20 per person)</label>
                <fieldset class="optGroup">
+                  <legend>Would you like us to provide customized cups/mugs for your matcha drinks? ($20 per person)</legend>
                   <label for="fYes">Yes</label>
                   <input name="customMugs" id="fYes" value="yes" type="radio">
                   <label for="fNo">No</label>
@@ -119,8 +118,8 @@
             </div>            
 
             <div class="formRow">
-               <label>Would you like warmed/cooled pillows for your stay? ($30 per person)</label>
                <fieldset class="optGroup">
+                  <legend>Would you like warmed/cooled pillows for your stay? ($30 per person)</legend>
                   <label for="cYes">Yes</label>
                   <input name="specialPillows" id="cYes" value="yes" type="radio">
                   <label for="cNo">No</label>
@@ -187,9 +186,9 @@
 </main>
    <footer>
       <h2>ABOUT US</h2>
-      <a href="#">Our Story</a> <a href="#">Blog</a>
+      <a href="index.html">Our Story</a>
       <h2>CUSTOMER SERVICE</h2>
-      <a href="#">Contact Us</a> <a href="#">FAQs</a>
+      <a href="contact.html">Contact Us</a> <a href="#">FAQs</a>
       <h2>POLICIES</h2>
       <a href="#">Privacy Policy</a> <a href="#">Terms of Use</a>
       <address>
@@ -199,6 +198,5 @@
       +81 70-1433-0678
       </address>
    </footer>
-</div>
 </body>
 </html>
